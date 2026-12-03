@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: friopar-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-friopar}
+      POSTGRES_USER: ${DB_USERNAME:-friopar}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - friopar-postgres-data:/var/lib/postgresql/data
+    networks:
+      - internal
+
+  app:
+    build: .
+    container_name: friopar-back
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    env_file:
+      - .env
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/${DB_NAME:-friopar}
+      SERVER_PORT: 8000
+    volumes:
+      - ./certs:/certs:ro
+    networks:
+      - internal
+      - web
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: friopar-cloudflared
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - app
+    networks:
+      - web
+
+networks:
+  internal:
+  web:
+
+volumes:
+  friopar-postgres-data:

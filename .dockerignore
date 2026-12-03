@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+*.iml
+data/
+.env
+.env.*
+!.env.example
+application-local.yml
+.git/
+.specify/
+docs/
+postman/

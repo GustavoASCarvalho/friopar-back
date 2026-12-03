@@ -1,0 +1,132 @@
+{
+  "info": {
+    "_postman_id": "b7f2a6b0-2f7f-4c1a-9a0b-8c1f5b6f4e10",
+    "name": "Friopar Back - Mercado Livre",
+    "description": "Rotas do backend Friopar: bootstrap de autorização com o Mercado Livre e rotas de produtos consumidas pelo frontend.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "code",
+      "value": "",
+      "type": "string",
+      "description": "Code copiado da URL do Google após autorizar (expira em ~10 min, uso único)"
+    },
+    {
+      "key": "productId",
+      "value": "",
+      "type": "string",
+      "description": "Id de um item do Mercado Livre, ex: MLB123456789"
+    }
+  ],
+  "item": [
+    {
+      "name": "Auth (Mercado Livre)",
+      "item": [
+        {
+          "name": "Get authorize URL",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/ml/authorize-url",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "ml", "authorize-url"]
+            },
+            "description": "Retorna a URL de autorização do Mercado Livre para abrir no navegador."
+          },
+          "response": []
+        },
+        {
+          "name": "Exchange code",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"{{code}}\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/ml/exchange-code",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "ml", "exchange-code"]
+            },
+            "description": "Troca o code (copiado do navegador após autorizar) por access/refresh tokens, persistindo em disco."
+          },
+          "response": []
+        },
+        {
+          "name": "Auth status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/ml/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "ml", "status"]
+            },
+            "description": "Mostra se há uma autorização ativa com o Mercado Livre no momento."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "List products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/products",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "products"]
+            },
+            "description": "Lista os itens ativos da loja no Mercado Livre (cacheado, TTL 5 min)."
+          },
+          "response": []
+        },
+        {
+          "name": "Get product by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/products/{{productId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "products", "{{productId}}"]
+            },
+            "description": "Detalhe de um item pelo id do Mercado Livre (cacheado, TTL 10 min)."
+          },
+          "response": []
+        },
+        {
+          "name": "Evict product cache",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/products/cache/evict",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "products", "cache", "evict"]
+            },
+            "description": "Limpa o cache de produtos (conveniência para testes, força ir buscar dados novos no Mercado Livre)."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

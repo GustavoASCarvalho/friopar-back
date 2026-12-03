@@ -1,0 +1,16 @@
+UPDATE products SET ncm = '84143011' WHERE id = 'PRD-seed-01';
+UPDATE products SET ncm = '84143011' WHERE id = 'PRD-seed-02';
+UPDATE products SET ncm = '84213990' WHERE id = 'PRD-seed-03';
+UPDATE products SET ncm = '84213990' WHERE id = 'PRD-seed-04';
+UPDATE products SET ncm = '38247890' WHERE id = 'PRD-seed-05';
+UPDATE products SET ncm = '29037100' WHERE id = 'PRD-seed-06';
+UPDATE products SET ncm = '85322200' WHERE id = 'PRD-seed-07';
+UPDATE products SET ncm = '85334011' WHERE id = 'PRD-seed-08';
+UPDATE products SET ncm = '90321010' WHERE id = 'PRD-seed-09';
+UPDATE products SET ncm = '84818021' WHERE id = 'PRD-seed-10';
+UPDATE products SET ncm = '72173090' WHERE id = 'PRD-seed-11';
+UPDATE products SET ncm = '83111000' WHERE id = 'PRD-seed-12';
+UPDATE products SET ncm = '65061000' WHERE id = 'PRD-seed-13';
+UPDATE products SET ncm = '42032100' WHERE id = 'PRD-seed-14';
+UPDATE products SET ncm = '84681000' WHERE id = 'PRD-seed-15';
+UPDATE products SET ncm = '85159000' WHERE id = 'PRD-seed-16';

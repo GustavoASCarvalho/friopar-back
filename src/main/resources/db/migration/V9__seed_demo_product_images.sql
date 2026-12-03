@@ -1,0 +1,16 @@
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Compressor+Embraco&font=roboto' WHERE id = 'PRD-seed-01';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Compressor+Tecumseh&font=roboto' WHERE id = 'PRD-seed-02';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Filtro+Secador&font=roboto' WHERE id = 'PRD-seed-03';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Filtro+Bidirecional&font=roboto' WHERE id = 'PRD-seed-04';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Gas+R410A&font=roboto' WHERE id = 'PRD-seed-05';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Gas+R22&font=roboto' WHERE id = 'PRD-seed-06';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Capacitor+Partida&font=roboto' WHERE id = 'PRD-seed-07';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Rele+PTC&font=roboto' WHERE id = 'PRD-seed-08';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Termostato&font=roboto' WHERE id = 'PRD-seed-09';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Valvula+TEX2&font=roboto' WHERE id = 'PRD-seed-10';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Arame+MIG&font=roboto' WHERE id = 'PRD-seed-11';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Eletrodo+E6013&font=roboto' WHERE id = 'PRD-seed-12';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Mascara+Solda&font=roboto' WHERE id = 'PRD-seed-13';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Luva+Solda&font=roboto' WHERE id = 'PRD-seed-14';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Macarico+Oxicorte&font=roboto' WHERE id = 'PRD-seed-15';
+UPDATE products SET image_url = 'https://placehold.co/600x600/f4f8fb/5c7387?text=Bico+MIG&font=roboto' WHERE id = 'PRD-seed-16';

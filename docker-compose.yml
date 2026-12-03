@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: friopar-postgres
+    environment:
+      POSTGRES_DB: friopar
+      POSTGRES_USER: friopar
+      POSTGRES_PASSWORD: friopar
+    ports:
+      - "5432:5432"
+    volumes:
+      - friopar-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  friopar-postgres-data:

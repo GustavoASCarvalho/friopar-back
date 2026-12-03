@@ -1,0 +1,66 @@
+google:
+  client-id: ${GOOGLE_CLIENT_ID:538441653904-fsd0j1mmoeq4umq9soibl8ge00u3cqop.apps.googleusercontent.com}
+
+mercadopago:
+  access-token: ${MP_ACCESS_TOKEN:}
+  webhook-secret: ${MP_WEBHOOK_SECRET:}
+  public-key: ${MP_PUBLIC_KEY:}
+
+melhorenvio:
+  client-id: ${MELHOR_ENVIO_CLIENT_ID:}
+  client-secret: ${MELHOR_ENVIO_CLIENT_SECRET:}
+  redirect-uri: ${MELHOR_ENVIO_REDIRECT_URI:http://localhost:8000/api/shipping/melhor-envio/callback}
+  sandbox: ${MELHOR_ENVIO_SANDBOX:true}
+  origin-cep: ${MELHOR_ENVIO_ORIGIN_CEP:}
+
+notafiscal:
+  certificado-path: ${NFE_CERTIFICADO_PATH:}
+  certificado-senha: ${NFE_CERTIFICADO_SENHA:}
+  producao: ${NFE_PRODUCAO:false}
+  serie: ${NFE_SERIE:2}
+  csosn: ${NFE_CSOSN:102}
+  pis-cofins-cst: ${NFE_PIS_COFINS_CST:08}
+  crt: ${NFE_CRT:1}
+  emitente-razao-social: ${NFE_EMITENTE_RAZAO_SOCIAL:}
+  emitente-cnpj: ${NFE_EMITENTE_CNPJ:}
+  emitente-ie: ${NFE_EMITENTE_IE:}
+  emitente-telefone: ${NFE_EMITENTE_TELEFONE:}
+  emitente-email: ${NFE_EMITENTE_EMAIL:}
+  emitente-cep: ${NFE_EMITENTE_CEP:}
+  emitente-logradouro: ${NFE_EMITENTE_LOGRADOURO:}
+  emitente-numero: ${NFE_EMITENTE_NUMERO:}
+  emitente-complemento: ${NFE_EMITENTE_COMPLEMENTO:}
+  emitente-bairro: ${NFE_EMITENTE_BAIRRO:}
+  emitente-cidade: ${NFE_EMITENTE_CIDADE:}
+  emitente-codigo-municipio: ${NFE_EMITENTE_CODIGO_MUNICIPIO:}
+  emitente-uf: ${NFE_EMITENTE_UF:}
+  resp-tec-cnpj: ${NFE_RESP_TEC_CNPJ:}
+  resp-tec-contato: ${NFE_RESP_TEC_CONTATO:}
+  resp-tec-email: ${NFE_RESP_TEC_EMAIL:}
+  resp-tec-fone: ${NFE_RESP_TEC_FONE:}
+  mock-sefaz: ${NFE_MOCK_SEFAZ:false}
+
+app:
+  site-base-url: ${SITE_BASE_URL:http://localhost:4200}
+  api-base-url: ${APP_API_BASE_URL:http://localhost:8000}
+  auth:
+    jwt-secret: ${APP_JWT_SECRET:dev-only-insecure-secret-change-me-32-chars-minimum}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:4200}
+
+server:
+  port: ${SERVER_PORT:8000}
+
+spring:
+  application:
+    name: friopar-back
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/friopar}
+    username: ${DB_USERNAME:friopar}
+    password: ${DB_PASSWORD:friopar}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    locations: classpath:db/migration

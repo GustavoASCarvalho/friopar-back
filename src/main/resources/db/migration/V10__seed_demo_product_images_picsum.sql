@@ -1,0 +1,16 @@
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-01/200/300' WHERE id = 'PRD-seed-01';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-02/200/300' WHERE id = 'PRD-seed-02';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-03/200/300' WHERE id = 'PRD-seed-03';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-04/200/300' WHERE id = 'PRD-seed-04';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-05/200/300' WHERE id = 'PRD-seed-05';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-06/200/300' WHERE id = 'PRD-seed-06';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-07/200/300' WHERE id = 'PRD-seed-07';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-08/200/300' WHERE id = 'PRD-seed-08';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-09/200/300' WHERE id = 'PRD-seed-09';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-10/200/300' WHERE id = 'PRD-seed-10';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-11/200/300' WHERE id = 'PRD-seed-11';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-12/200/300' WHERE id = 'PRD-seed-12';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-13/200/300' WHERE id = 'PRD-seed-13';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-14/200/300' WHERE id = 'PRD-seed-14';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-15/200/300' WHERE id = 'PRD-seed-15';
+UPDATE products SET image_url = 'https://picsum.photos/seed/PRD-seed-16/200/300' WHERE id = 'PRD-seed-16';

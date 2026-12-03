@@ -1,0 +1,17 @@
+INSERT INTO products (id, code, name, brand, specs, price, old_price, in_stock, stock_quantity, image_url, category_name, hidden, featured, featured_order, note, created_at, updated_at) VALUES
+('PRD-seed-01', 'CP-EM35', 'Compressor Embraco EM35HLR 220V', 'Embraco', '1/3 HP · R134a · 220V', 890.00, 990.00, TRUE, 6, NULL, 'Compressores', FALSE, TRUE, 1, NULL, now(), now()),
+('PRD-seed-02', 'CP-AE4440', 'Compressor Tecumseh AE4440Y', 'Tecumseh', '1/4 HP · R134a · 220V', 1050.00, NULL, TRUE, 4, NULL, 'Compressores', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-03', 'FS-025D', 'Filtro Secador 1/4" Rosca', 'Danfoss', 'Bidirecional · até 3,5 Ton', 34.90, NULL, TRUE, 48, NULL, 'Filtros e Secadores', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-04', 'FS-040C', 'Filtro Secador Bidirecional 1/4"', 'Castel', 'Alta capacidade de retenção de umidade', 59.90, NULL, FALSE, 0, NULL, 'Filtros e Secadores', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-05', 'GR-410A', 'Gás Refrigerante R410A Cilindro 11,3kg', 'Linde', 'Cilindro retornável · 11,3kg', 420.00, NULL, TRUE, 10, NULL, 'Gases Refrigerantes', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-06', 'GR-022', 'Gás Refrigerante R22 Cilindro 13,6kg', 'White Martins', 'Cilindro retornável · 13,6kg', 580.00, 650.00, TRUE, 3, NULL, 'Gases Refrigerantes', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-07', 'CP-189227', 'Capacitor de Partida 189-227uF', 'Epcos', '220V · eletrolítico', 28.50, NULL, TRUE, 60, NULL, 'Componentes Elétricos', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-08', 'RL-PTC01', 'Relé de Partida PTC', 'Embraco', 'Universal · compressores 1/4 a 1/3 HP', 19.90, NULL, TRUE, 75, NULL, 'Componentes Elétricos', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-09', 'TM-UNIV1', 'Termostato Mecânico Universal', 'Fael', 'Bulbo capilar · -20°C a 10°C', 42.00, NULL, TRUE, 22, NULL, 'Termostatos e Controles', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-10', 'VE-TEX2', 'Válvula de Expansão Termostática TEX2', 'Danfoss', 'Equalização externa · R404A/R507', 310.00, NULL, TRUE, 5, NULL, 'Válvulas', FALSE, TRUE, 2, NULL, now(), now()),
+('PRD-seed-11', 'AM-ER70S6', 'Arame MIG ER70S-6 1.0mm Rolo 15kg', 'ESAB', 'Diâmetro 1,0mm · rolo 15kg', 340.00, NULL, TRUE, 14, NULL, 'Solda MIG/MAG', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-12', 'EL-E6013', 'Eletrodo Revestido E6013 2,5mm Cx 5kg', 'Lincoln Electric', 'Caixa com 5kg · uso geral', 95.00, NULL, TRUE, 30, NULL, 'Solda Eletrodo', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-13', 'MS-AUTO1', 'Máscara de Solda Automática', 'ESAB', 'Tonalidade variável · sensor duplo', 420.00, 499.00, TRUE, 8, NULL, 'EPI para Solda', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-14', 'LV-RASPA1', 'Luva de Raspa de Couro para Solda', 'Kepler Weber', 'Cano longo · reforçada', 38.00, NULL, TRUE, 50, NULL, 'EPI para Solda', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-15', 'MC-OXI01', 'Maçarico Oxicorte Conjunto Completo', 'White Martins', 'Conjunto com mangueiras e manômetros', 650.00, NULL, TRUE, 2, NULL, 'Solda Oxicorte', FALSE, FALSE, NULL, NULL, now(), now()),
+('PRD-seed-16', 'BC-MIG08', 'Bico de Solda MIG 0,8mm (pacote 10un)', 'ESAB', 'Compatível com tochas MB15', 45.00, NULL, FALSE, 0, NULL, 'Solda MIG/MAG', FALSE, FALSE, NULL, NULL, now(), now());
