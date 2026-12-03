@@ -24,7 +24,7 @@ services:
       DB_URL: jdbc:postgresql://postgres:5432/${DB_NAME:-friopar}
       SERVER_PORT: 8000
     volumes:
-      - ./certs:/certs:ro
+      - C:/Workspace/certs:/certs:ro
     networks:
       - internal
       - web
